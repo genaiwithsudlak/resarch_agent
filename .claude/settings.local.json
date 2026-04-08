@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp icons.tsx icons.tsx.bak)",
+      "Bash(mkdir -p ui)",
+      "Bash(mv icons.tsx ui/)"
+    ]
+  }
+}
