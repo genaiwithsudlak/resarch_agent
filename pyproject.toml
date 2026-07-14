@@ -1,0 +1,7 @@
+[project]
+name = "resarch-agent"
+version = "0.1.0"
+description = "Autonomous resarch agent"
+readme = "README.md"
+requires-python = ">=3.11.13, <=3.13.11"
+dependencies = []
